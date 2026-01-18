@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Planner AI</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="planner-app">
+
+  <header>
+    <h1>📚 Study Planner AI</h1>
+  </header>
+
+  <section class="setup">
+    <input type="text" id="subjectName" placeholder="Fan nomi">
+    <select id="subjectLevel">
+      <option value="1">Oson</option>
+      <option value="2">O‘rtacha</option>
+      <option value="3">Qiyin</option>
+    </select>
+    <button id="addSubject">Add</button>
+
+    <input type="number" id="dailyHours" placeholder="Kuniga necha soat?">
+    <button id="generatePlan">Generate Plan</button>
+  </section>
+
+  <section class="subjects" id="subjectList"></section>
+
+  <section class="week-plan" id="weekPlan"></section>
+
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
